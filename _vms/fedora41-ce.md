@@ -4,7 +4,7 @@
 layout: vm
 # API response data
 name: "fedora41-ce"
-downloads: 377
+downloads: 378
 description: "Fedora 41 Cloud Edition"
 short_description: ""
 is_private: false
