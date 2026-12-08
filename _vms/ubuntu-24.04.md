@@ -4,7 +4,7 @@
 layout: vm
 # API response data
 name: "ubuntu-24.04"
-downloads: 6648
+downloads: 6683
 description: "Ubuntu-24.04 Server ISO install"
 short_description: ""
 is_private: false
