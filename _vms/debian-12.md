@@ -4,7 +4,7 @@
 layout: vm
 # API response data
 name: "debian-12"
-downloads: 2297
+downloads: 2346
 description: "Debian 12 with GNOME"
 short_description: ""
 is_private: false
