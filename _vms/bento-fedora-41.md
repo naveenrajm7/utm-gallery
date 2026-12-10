@@ -4,7 +4,7 @@
 layout: vm
 # API response data
 name: "fedora-41"
-downloads: 812
+downloads: 822
 description: "Vanilla Fedora 41 Vagrant box created with Bento by Progress Chef"
 short_description: "Vanilla Fedora 41 Vagrant box created with Bento by Progress Chef"
 is_private: false

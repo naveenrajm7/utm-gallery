@@ -4,7 +4,7 @@
 layout: vm
 # API response data
 name: "fedora-41"
-downloads: 1123
+downloads: 1131
 description: "Fedora-41 Server with GNOME"
 short_description: ""
 is_private: false
