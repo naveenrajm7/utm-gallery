@@ -4,7 +4,7 @@
 layout: vm
 # API response data
 name: "bookworm"
-downloads: 3620
+downloads: 3642
 description: "Debian 12 Generic Cloud Image. "
 short_description: ""
 is_private: false
