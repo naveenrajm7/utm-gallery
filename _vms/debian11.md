@@ -4,7 +4,7 @@
 layout: vm
 # API response data
 name: "debian11"
-downloads: 1182
+downloads: 1186
 description: "Debian 11 (Xfce) from original UTM Gallery\n"
 short_description: ""
 is_private: false
