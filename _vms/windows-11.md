@@ -4,7 +4,7 @@
 layout: vm
 # API response data
 name: "windows-11"
-downloads: 23531
+downloads: 23752
 description: "Microsoft Windows 11 Pro.\nBuilt with [Packer](https://github.com/naveenrajm7/packer-plugin-utm)\nUsing the template from [Bento](https://github.com/naveenrajm7/utm-box)"
 short_description: ""
 is_private: false
