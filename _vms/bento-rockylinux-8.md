@@ -4,7 +4,7 @@
 layout: vm
 # API response data
 name: "rockylinux-8"
-downloads: 28262
+downloads: 28268
 description: "Vanilla Rockylinux 8 Vagrant box created with Bento by Progress Chef. This box will be updated with the latest releases of Rockylinux 8 as they become available"
 short_description: "Vanilla Rockylinux 8 Vagrant box created with Bento by Progress Chef"
 is_private: false
