@@ -4,7 +4,7 @@
 layout: vm
 # API response data
 name: "alpine-ce"
-downloads: 3873
+downloads: 3918
 description: "Alpine Linux Cloud box"
 short_description: ""
 is_private: false

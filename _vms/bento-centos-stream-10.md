@@ -4,7 +4,7 @@
 layout: vm
 # API response data
 name: "centos-stream-10"
-downloads: 1242
+downloads: 1245
 description: "Vanilla Centos stream 10 Vagrant box created with Bento by Progress Chef"
 short_description: "Vanilla Centos stream 10 Vagrant box created with Bento by Progress Chef"
 is_private: false
